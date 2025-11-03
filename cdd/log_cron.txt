@@ -1,0 +1,5 @@
+0: command not found
+Traceback (most recent call last):
+  File "/mnt/c/Users/rafaelpedroso-ieg/OneDrive - Instituto Germinare/Germinare/INTER/Ciencia de dados/ConnBds.py", line 1, in <module>
+    import psycopg2
+ModuleNotFoundError: No module named 'psycopg2'
